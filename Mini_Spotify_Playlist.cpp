@@ -50,7 +50,7 @@ public:
     }
 
     void printPlaylist() const {
-        cout << "--- Your Awesome Playlist ---" << endl;
+        cout << "--- The Best Playlist Ever ---" << endl;
         if (size == 0) {
             cout << "(The playlist is currently empty)" << endl;
         } else {
@@ -65,15 +65,15 @@ public:
 int main() {
     Playlist myPlaylist;
 
-    myPlaylist.addSong("Africa - Toto");
-    myPlaylist.addSong("Take On Me - a-ha");
-    myPlaylist.addSong("Don't Stop Me Now - Queen");
+    myPlaylist.addSong("My Own Prison - Creed");
+    myPlaylist.addSong("Cookie Clicker - C418");
+    myPlaylist.addSong("How Does It Feel - EskimoJoeMusic");
     
     cout << "--- Adding 3 songs ---" << endl;
     myPlaylist.printPlaylist();
     
     cout << "--- Adding a 4th song (should trigger resize) ---" << endl;
-    myPlaylist.addSong("Mr. Brightside - The Killers"); 
+    myPlaylist.addSong("Un Millon - The Marias"); 
     myPlaylist.printPlaylist();
 
     cout << "--- Removing the last song ---" << endl;
